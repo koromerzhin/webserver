@@ -129,7 +129,7 @@ services:
   mariadb:
     # Majeure 13.x : sauvegarder les volumes avant le premier démarrage
     # (upgrade du datadir), puis vérifier les logs d'init.
-    image: mariadb:13.0.2
+    image: mariadb:13.1.2
     command: --transaction-isolation=READ-COMMITTED --binlog-format=ROW --innodb-file-per-table=1 --skip-innodb-read-only-compressed
     environment:
       MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
